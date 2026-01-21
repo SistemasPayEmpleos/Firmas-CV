@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "449353270720",
+    "firebase_url": "https://candidatos-pay-empleos-default-rtdb.firebaseio.com",
+    "project_id": "candidatos-pay-empleos",
+    "storage_bucket": "candidatos-pay-empleos.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449353270720:android:1124418a154a6c66c67425",
+        "android_client_info": {
+          "package_name": "com.example.firmas_cv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6hcOzEdu7vXq-xCwkadwf_7wngy4SgZw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
